@@ -1,0 +1,9 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Sample Logo</title>
+  <desc id="desc">Neutral placeholder logo for the sample app.</desc>
+  <rect width="300" height="200" fill="#e0e0e0" />
+  <rect x="20" y="20" width="260" height="160" rx="12" fill="#c7c7c7" />
+  <text x="150" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#333">
+    Sample Logo
+  </text>
+</svg>
